@@ -114,6 +114,9 @@ categoryList:
 #    - id: 5000000376
 #      name: Summer
 #      logoUrl: https://web-image-storage.s3-ap-southeast-1.amazonaws.com/category/summer.png
+    - id: null
+      name: Seasonal Hampers & Flowers
+      logoUrl: https://shop.villamarket.com/public/image/category/hampers.webp  
     - id: 38153
       name: Pre Order
       logoUrl: https://shop.villamarket.com/public/image/category/pre-order.webp
