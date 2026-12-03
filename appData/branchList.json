@@ -550,26 +550,26 @@
 		"hub": "1016"
 	},
 	{
-		"name": "Index Hua Hin",
-		"name_th": "หัวหิน (Index)",
+		"name": "Index Hua Hin (New)",
+		"name_th": "หัวหิน (Indexใหม่)",
 		"distance": "3.0 km",
 		"latlng": [
-			12.59948,
-			99.95025
+			12.60673,
+			99.95013
 		],
-		"address": "17/139 Soi Moo Baan Borfai",
+		"address": "27/126 Soi Moo Baan Borfai",
 		"subDistrict": "-",
 		"district": "Hua Hin",
-		"address_th": "17/139 ถนนเพชรเกษม ตำบลหัวหิน อำเภอหัวหิน",
+		"address_th": "27/126 ซอยหมู่บ้านบ่อฝ้าย ตำบลหัวหิน อำเภอหัวหิน",
 		"province": "Prachuabkirikhan",
 		"province_th": "ประจวบคีรีขันธ์",
 		"postcode": "77110",
-		"phoneNumber": "02-502-7376",
+		"phoneNumber": "02-502-7395",
 		"active": false,
-		"location_url": "https://www.google.co.th/maps/place/Villa+Market+-+Index+Hua+Hin/@12.5818245,99.9374518,14z/data=!4m8!1m2!2m1!1sVilla+Market+-+huahin!3m4!1s0x30fdaa6120ef7bbb:0x4e24ad935bb61f86!8m2!3d12.599327!4d99.95093",
-		"code": "-",
-		"online": false,
-		"hub": "-"
+		"location_url": "https://www.google.com/maps/place/%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B9%8C+%E0%B8%A5%E0%B8%B4%E0%B8%9F%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%A1%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B9%8C+%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%AB%E0%B8%B4%E0%B8%99/@12.6066434,99.9492706,427m/data=!3m1!1e3!4m6!3m5!1s0x30fdab0028f7a203:0x9ed0e7d69f3119ca!8m2!3d12.6067413!4d99.9501351!16s%2Fg%2F11yzq20h3j?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=12664c24-45ae-4a20-9147-d6291613fc28",
+		"code": "1060",
+		"online": true,
+		"hub": "1060"
 	},
 	{
 		"name": "Pattaya",
