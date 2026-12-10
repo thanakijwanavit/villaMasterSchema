@@ -66,6 +66,9 @@ categoryList:
     - id: null
       name: Grocery
       logoUrl: https://shop.villamarket.com/public/image/category/grocery.webp
+    - id: 5000000333
+      name: Seasonal
+      logoUrl: https://shop.villamarket.com/public/image/category/hampers.webp      
     - id: null
       name: Confectionery & Snacks
       logoUrl: https://shop.villamarket.com/public/image/category/confectionery.webp
@@ -114,9 +117,6 @@ categoryList:
 #    - id: 5000000376
 #      name: Summer
 #      logoUrl: https://web-image-storage.s3-ap-southeast-1.amazonaws.com/category/summer.png
-    - id: 5000000333
-      name: Seasonal
-      logoUrl: https://shop.villamarket.com/public/image/category/hampers.webp  
     - id: 38153
       name: Pre Order
       logoUrl: https://shop.villamarket.com/public/image/category/pre-order.webp
