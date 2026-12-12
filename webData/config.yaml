@@ -45,6 +45,9 @@ paymentMethods:
   - id: "AmexMastercard"
     name: "AMEX"
     img: ["amex.svg"]
+  - id: "Bitkub THBK"
+    name: "Bitkub THBK"
+    img: ["kub-wallet-black.svg"]
   # - id: "AmexV2"
   #   name: "AMEX"
   #   img: ["amex.svg"]
