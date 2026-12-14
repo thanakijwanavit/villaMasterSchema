@@ -45,9 +45,6 @@ paymentMethods:
   - id: "Wechat"
     name: "Wechat"
     img: ["wechat-pay.svg"]
-  - id: "Bitkub THBK"
-    name: "Bitkub THBK"
-    img: ["KUB Wallet Black.svg"]
   # - id: "AmexV2"
   #   name: "AMEX"
   #   img: ["amex.svg"]
