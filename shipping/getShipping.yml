@@ -1,5 +1,5 @@
 $id: https://github.com/
-$schema: http://json-schema.org/schema#
+$schema: http://json-schema.org/draft-07/schema#
 properties:
   queryStringParameters:
     properties:
@@ -11,8 +11,8 @@ properties:
         type: integer
     required:
     - lat
-    - long
+    - lon
     type: object
 required:
 - queryStringParameters
-type: objec
+type: object

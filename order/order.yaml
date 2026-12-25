@@ -1,4 +1,4 @@
-$schema: http://json-schema.org/schema#
+$schema: http://json-schema.org/draft-07/schema#
 # additionalProperties: false
 definitions:
     BillingInfo:
@@ -375,6 +375,7 @@ properties:
             - "LINE"
             - "SALETOOL"
             - "APP"
+            - null
     appInfo:
         $ref: '#/definitions/AppInfo'
     saleId:
