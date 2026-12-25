@@ -43,11 +43,6 @@
 "memberChildrenLessThan": 0,
 "MemberChildrenGreaterThan":2,
 "VplusNo" : "A00000",
-"VplusMobile" : "0800000000",
-"card2c2pToken":[
-                {"maskedCardNumber":"00000XXXXXXX0000",
-                 "encryptedToken":"0000000000"
-                }
-                ]
+"VplusMobile" : "0800000000"
 }
 
